@@ -6,9 +6,9 @@ Finds and counts colored balls in photos using classic computer vision (no neura
 
 | | |
 |---|---|
-| **Type** | University project |
-| **Built** | October 2025 |
-| **Area** | Computer vision · statistics |
+| Type | University project |
+| Built | October 2025 |
+| Area | Computer vision · statistics |
 
 ## How it works
 
